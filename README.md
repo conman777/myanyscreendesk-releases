@@ -15,6 +15,9 @@ setup window to allow Screen Recording and Accessibility.
 isn't signed yet, so Windows may show "Windows protected your PC": click
 **More info → Run anyway**.
 
+**Linux (x64):** download `Openscreen-<version>.AppImage`, make it executable
+(`chmod +x Openscreen-*.AppImage`, or Properties → Allow executing) and run it.
+
 ## Updates
 
 Openscreen checks for updates by itself and downloads them in the background.
